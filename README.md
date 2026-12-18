@@ -26,11 +26,11 @@ This repository contains five MERN Stack development exercises completed as part
 
 ```text
 MERN-FSD-EXERCISES/
-├── 01-MERN-USER-MANAGEMENT-EXERCISE/
-├── 02-MERN-JWT-AUTH-EXERCISE/
-├── 03-MERN-USER-REQUEST-EXERCISE/
-├── 04-MERN-AUTH-FRONTEND-EXERCISE/
-├── 05-MERN-REQUEST-WORKFLOW-EXERCISE/
+├── 01-User-Management/
+├── 02-JWT-Authentication/
+├── 03-User-Request-System/
+├── 04-Authentication-Frontend/
+├── 05-Request-Workflow/
 └── README.md
 ```
 
